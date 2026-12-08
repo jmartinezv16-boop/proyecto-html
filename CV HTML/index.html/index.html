@@ -1,85 +1,102 @@
-<header>id="header">.
-    <!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi CV</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi CV</title>
+  </head>
+  <body>
+    <header id="header">
+      <img src="foto.jpg" alt="Foto de perfil" width="150" />
+      <h1>jeferson andres martinez vargas</h1>
+      <p>estudiante de ingenieria de software residencia colombiana</p>
+    </header>
+    <main>
+      <section id="estudios">
+        <h2>bachillerato pregrado en fisioterapia estudiante de ingenieria</h2>
+        <ul>
+          <li>Bachiller académico - santa maria año 2012</li>
+          <li>pregrado estudiante ingeniera de software</li>
+          <li>universidad el rosario fisioterapeuta</li>
+        </ul>
+      </section>
 
-  <header id="header">
-    <img src="foto.jpg" alt="Foto de perfil" width="150">
-    <h1>jeferson andres martinez vargas</h1>
-    <p>estudiante de ingenieria de software residencia colombiana</p>
-  </header>
+      <section id="experiencia">
+        <h2>fisoterapeuta 8 años de experiencia</h2>
+        <ul>
+          <li>terapeuta fisico soat</li>
+          <li>terapeuta fisico año 2018</li>
+        </ul>
+      </section>
 
-  <main>
+      <section id="habilidades">
+        <h2>manejo de post operatorio rehabilitacion fisica</h2>
+        <ul>
+          <li>HTML</li>
+          <li>Trabajo en equipo</li>
+          <li>Comunicación</li>
+        </ul>
+      </section>
 
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <form action="" method="post">
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Nombre"
+            required
+          />
+          <br />
 
-    <section id="estudios">
-      <h2>bachillerato pregrado en fisioterapia estudiante de ingenieria </h2>
+          <label for="correo">Correo</label>
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="Correo"
+            required
+          />
+          <br />
+
+          <label for="telefono">Número de teléfono</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="Teléfono"
+          />
+          <br />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Mensaje"
+          ></textarea>
+          <br />
+
+          <input type="submit" value="Enviar" />
+        </form>
+      </section>
+    </main>
+    <footer>
+      <h2>Métodos de contacto</h2>
       <ul>
-        <li>Bachiller académico - santa maria año 2012</li>
-        <li>pregrado estudiante ingeniera de software</li>
-        <li>universidad el rosario fisioterapeuta</li>
+        <li>
+          Correo: <a href="mailto:tucorreo@email.com">andresdff12@gmail.com</a>
+        </li>
+        <li>Teléfono: <a href="tel:+570000000000">+57 319609727</a></li>
+        <li>
+          Instagram:
+          <a href="https://instagram.com/andresusuario" target="_blank"
+            >@tuusuario</a
+          >
+        </li>
       </ul>
-    </section>
-
-  
-    <section id="experiencia">
-      <h2>fisoterapeuta 8 años de experiencia</h2>
-      <ul>
-        <li>terapeuta fisico soat</li>
-        <li>terapeuta fisico año 2018</li>
-      </ul>
-    </section>
-
-    <
-    <section id="habilidades">
-      <h2>manejo de post operatorio rehabilitacion fisica</h2>
-      <ul>
-        <li>HTML</li>
-        <li>Trabajo en equipo</li>
-        <li>Comunicación</li>
-      </ul>
-    </section>
-
-
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <form action="" method="post">
-        <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
-        <br>
-
-        <label for="correo">Correo</label>
-        <input type="email" id="correo" name="correo" placeholder="Correo" required>
-        <br>
-
-        <label for="telefono">Número de teléfono</label>
-        <input type="tel" id="telefono" name="telefono" placeholder="Teléfono">
-        <br>
-
-        <label for="mensaje">Mensaje</label>
-        <textarea id="mensaje" name="mensaje" placeholder="Mensaje"></textarea>
-        <br>
-
-        <button type="submit">Enviar</button>
-      </form>
-    </section>
-
-  </main>
-  <footer>
-    <h2>Métodos de contacto</h2>
-    <ul>
-      <li>Correo: <a href="mailto:tucorreo@email.com">andresdff12@gmail.com</a></li>
-      <li>Teléfono: <a href="tel:+570000000000">+57 319609727</a></li>
-      <li>Instagram: <a href="https://instagram.com/andresusuario" target="_blank">@tuusuario</a></li>
-    </ul>
-    <a href="#header">Ir al tope de la página</a>
-  </footer>
-
-</body>
+      <a href="#header">Ir al tope de la página</a>
+    </footer>
+  </body>
 </html>
-
